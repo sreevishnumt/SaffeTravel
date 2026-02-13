@@ -6,25 +6,138 @@
     <title>TravelWeb</title>
 </head>
 <body>
-        <div class="header">
-        <ul>
-            <li><a href="#Home"></a></li>
-            <li><a href="#Destinations"></a></li>
-            <li><a href="#Features"></a></li>
-            <li><a href="#Contact"></a></li>
+<header>
+    <div class="nav">
+        <div>SAFFE TRAVEL</div>
+
+        <ul class="nav-links" id="links">
+            <li><a href="#Home">Home</a></li>
+            <li><a href="#Destinations">Destinations</a></li>
+            <li><a href="#Features">Features</a></li>
+            <li><a href="#Contact">Contact</a></li>
         </ul>
+
+        <div class="menu" onclick="toggleMenu()">☰</div>
     </div>
+</header>
+<main>
     <section id="Home">
-
-    </section>
-    <section id="Destinations" class="container">
-
+        <div class="hero-content">
+        <h1>Explore The World</h1>
+        <p>Your adventure begins here. Discover breathtaking destinations today.</p>
+        <button>Book Now</button>
+    </div>
     </section>
     <section id="Features" class="container">
+     <div class="about-container">
 
+        <div class="about-text">
+            <h2>About Our Travel App</h2>
+            <p>
+                Our mission is to make travel simple, affordable, and unforgettable.
+                Discover new destinations, book trips easily, and explore the world with confidence.
+            </p>
+
+            <div class="features">
+                <div class="feature-box">
+                    <h4>Easy Booking</h4>
+                    <p>Book flights and hotels in just a few clicks.</p>
+                </div>
+
+                <div class="feature-box">
+                    <h4>Smart Recommendations</h4>
+                    <p>Personalized destination suggestions for you.</p>
+                </div>
+
+                <div class="feature-box">
+                    <h4>Secure Payments</h4>
+                    <p>Safe and trusted payment system.</p>
+                </div>
+
+                <div class="feature-box">
+                    <h4>24/7 Support</h4>
+                    <p>We are here anytime you need assistance.</p>
+                </div>
+            </div>
+        </div>
+
+        <div>
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee" alt="Travel App">
+        </div>
+
+    </div>
+    </section>
+    <section id="Destinations" class="container">
+     <h2>Popular Destinations</h2>
+
+    <div class="destinations">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34" alt="Paris">
+            <div class="card-content">
+                <h3>Paris</h3>
+                <p>The city of lights, romance, and timeless beauty.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1505761671935-60b3a7427bad" alt="Maldives">
+            <div class="card-content">
+                <h3>Maldives</h3>
+                <p>Crystal-clear waters and luxury island escapes.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1" alt="Dubai">
+            <div class="card-content">
+                <h3>Dubai</h3>
+                <p>Modern architecture meets desert adventure.</p>
+            </div>
+        </div>
+
+    </div>
     </section>
     <section id="Contact" class="container">
+        <h2>Contact Us</h2>
+    <p>Have questions or want travel updates? Get in touch!</p>
 
+    <form>
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+    </form>
     </section>
+</main>
+<footer>
+     <div class="footer-container">
+
+        <div class="footer-box">
+            <h3>TravelSite</h3>
+            <p>Your trusted partner for unforgettable journeys.</p>
+        </div>
+
+        <div class="footer-box">
+            <h3>Quick Links</h3>
+            <a href="#Home">Home</a>
+            <a href="#Destinations">Destinations</a>
+            <a href="#Features">Features</a>
+            <a href="#Contact">Contact</a>
+        </div>
+
+        <div class="footer-box">
+            <h3>Follow Us</h3>
+            <a href="#">Facebook</a>
+            <a href="#">Instagram</a>
+            <a href="#">Twitter</a>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        © 2026 SaffeTravel | All Rights Reserved
+    </div>
+</footer>
 </body>
 </html>
